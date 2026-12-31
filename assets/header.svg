@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 252" role="img" aria-label="Hasan Abbas - Java Full Stack Engineer and Open Source Contributor">
+<title>Hasan Abbas — Java Full Stack Engineer</title>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101e33"/><stop offset="1" stop-color="#0b111b"/></linearGradient>
+<linearGradient id="line"><stop stop-color="#58a6ff"/><stop offset="1" stop-color="#243d62"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#22354f" stroke-width=".5"/></pattern>
+</defs>
+<rect x="1" y="1" width="958" height="250" rx="15" fill="url(#bg)" stroke="#303e54"/>
+<rect x="1" y="1" width="958" height="250" rx="15" fill="url(#grid)" opacity=".25"/>
+<path d="M32 26H570" stroke="url(#line)" stroke-width="2"/><circle cx="32" cy="26" r="4" fill="#58a6ff"/>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif">
+<text x="32" y="57" font-family="monospace" fill="#81b8f7" font-size="14" letter-spacing="2">SOFTWARE ENGINEERING / OPEN SOURCE</text>
+<text x="30" y="114" font-size="48" font-weight="700" fill="#f0f6fc">Hasan Abbas</text>
+<text x="32" y="150" font-size="22" font-weight="500" fill="#98c8ff">Java Full Stack Engineer</text>
+<text x="32" y="182" font-size="15" fill="#b4c4d8">Enterprise applications · Java ecosystem · Software quality</text>
+<g transform="translate(32 205)"><circle cx="5" cy="7" r="5" fill="#3fb950"/><circle cx="5" cy="7" r="5" fill="none" stroke="#3fb950"><animate attributeName="r" values="5;10;5" dur="3s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0;.8" dur="3s" repeatCount="indefinite"/></circle><text x="18" y="12" font-size="14" fill="#b1e9c0">Open to opportunities</text></g>
+</g>
+<g transform="translate(763 126)" fill="none">
+<circle r="84" stroke="#233c5b"/><ellipse rx="64" ry="84" stroke="#29496c"/><ellipse rx="32" ry="84" stroke="#29496c"/><ellipse rx="84" ry="33" stroke="#29496c"/><ellipse rx="84" ry="64" stroke="#29496c"/>
+<g stroke="#58a6ff" stroke-width="1.6"><path d="M-64 -30Q-5 -110 60 38"/><path d="M-63 49Q12 -2 72 -35"/><path d="M-20 -78Q-45 15 60 38"/></g>
+<g fill="#8cc8ff"><circle cx="-64" cy="-30" r="4"/><circle cx="60" cy="38" r="4"/><circle cx="-63" cy="49" r="4"/><circle cx="72" cy="-35" r="4"/><circle cx="-20" cy="-78" r="4"/></g>
+<circle r="96" stroke="#4576a9" stroke-dasharray="15 22" opacity=".65"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="40s" repeatCount="indefinite"/></circle>
+<rect x="-38" y="-21" width="76" height="42" rx="9" fill="#101e33" stroke="#6099cc"/><text text-anchor="middle" y="7" font-family="monospace" font-size="23" fill="#b9ddff">&lt;/&gt;</text>
+</g>
+</svg>
