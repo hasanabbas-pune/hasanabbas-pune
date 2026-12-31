@@ -10,7 +10,7 @@
 
 ## About me
 
-<img align="right" src="./assets/portrait.jpg" alt="Abstract anonymous developer portrait" width="210" />
+<img align="right" src="./assets/portrait.jpg?v=2" alt="Stylized blue halftone portrait of Hasan Abbas" width="210" />
 
 I'm a Java Full Stack Engineer with 2+ years of experience building enterprise web applications. My work spans Java and Spring Boot backend development, REST APIs, relational databases and modern frontend applications.
 
